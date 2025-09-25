@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Suresh General Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🛒 Suresh General Store</h1>
+    <input type="text" id="searchBar" placeholder="Search for products..." onkeyup="searchProducts()">
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <h3>Categories</h3>
+      <ul id="category-list">
+        <li onclick="filterByCategory('All')" class="active">All</li>
+        <li onclick="filterByCategory('Dairy')">🧀 Dairy</li>
+        <li onclick="filterByCategory('Snacks')">🍟 Snacks</li>
+        <li onclick="filterByCategory('Beverages')">🥤 Beverages</li>
+      </ul>
+    </aside>
+
+    <div class="products" id="products"></div>
+
+    <div class="cart-sidebar">
+      <h2>Your Cart 🛍️</h2>
+      <div id="cart-items"></div>
+      <h3 id="total">Total: ₹0</h3>
+      <button onclick="checkout()">Place Order on WhatsApp</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
